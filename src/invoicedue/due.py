@@ -14,7 +14,7 @@ def due_date(issued, terms):
 def days_overdue(issued, terms, today=None):
     """Days past the due date (0 if not overdue). Today is taken in UTC."""
     if today is None:
-        today = dt.datetime.now(dt.UTC).date()
+        today = dt.datetime.now(dt.timezone.utc).date()
     return max(0, (today - due_date(issued, terms)).days)
 
 
