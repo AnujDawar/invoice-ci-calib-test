@@ -1,0 +1,9 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "invoicedue"
+version = "1.2.0"
+description = "Invoice due dates and overdue checks"
+requires-python = ">=3.10"
